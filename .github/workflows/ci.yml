@@ -42,7 +42,7 @@ jobs:
           echo "tools: $list"
           echo "list=$list" >> "$GITHUB_OUTPUT"
 
-      - uses: taiki-e/install-action@9114bf4d891761788c546334fd37538eae1bf8b3 # v2.87.16
+      - uses: taiki-e/install-action@796b71f44efba433c90f3fb578eeb2fc2e0c364c # v2.91.2
         with:
           tool: ${{ steps.tools.outputs.list }}
 
